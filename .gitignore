@@ -1,0 +1,24 @@
+# Visual Studio build output
+x64/
+Debug/
+Release/
+.vs/
+
+# Build artifacts
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.idb
+*.exp
+*.lib
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+
+# Per-user Visual Studio settings
+*.user
+*.suo
