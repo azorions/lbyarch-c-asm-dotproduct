@@ -69,4 +69,4 @@ Release:
 
 ## Video
 
-[Video link](VIDEO_LINK_TBD)
+[Video link](https://youtu.be/0BQVGt8uRRw)
