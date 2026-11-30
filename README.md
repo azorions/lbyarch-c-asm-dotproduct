@@ -41,7 +41,7 @@ Average time of the kernel call only, in milliseconds. Each value is the average
 
 ## Analysis
 
-In Debug mode, the C version was about 3 times slower than the x86-64 version (45.362 ms vs 14.883 ms at n = 2^24). I think this is because Debug turns off optimization (/Od), so the C code is not as efficient as my assembly loop. In Release mode (/O2), the C version was about as fast as x86-64 (14.796 ms vs 15.274 ms at n = 2^24) since the compiler optimizes the C code. The x86-64 times stayed about the same in both builds because the .asm file is assembled the same way.
+In Debug mode, the C version was about 3 times slower than the x86-64 version (45.362 ms vs 14.883 ms at n = 2^24). I think this is because Debug turns off optimization (`/Od`), so the C code is not as efficient as my assembly loop. In Release mode (`/O2`), the C version was about as fast as x86-64 (14.796 ms vs 15.274 ms at n = 2^24) since the compiler optimizes the C code. The x86-64 times stayed about the same in both builds because the `.asm` file is assembled the same way.
 
 For both versions, the time went up at about the same rate as n. For example, 2^24 has 16 times more elements than 2^20, and it took about 16 to 18 times longer. The x86-64 output matched the C output for every size in both builds.
 
