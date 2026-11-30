@@ -1,8 +1,6 @@
 <Solution>
   <Configurations>
-    <BuildType Name="Debug" />
-    <BuildType Name="Release" />
     <Platform Name="x64" />
   </Configurations>
-  <Project Path="DotProduct/DotProduct.vcxproj" />
+  <Project Path="DotProduct/DotProduct.vcxproj" Id="5bb32a26-865d-4f22-9f5f-8abfdd5a068b" />
 </Solution>
