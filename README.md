@@ -69,4 +69,4 @@ Release:
 
 ## Video
 
-[Video link](https://youtu.be/0BQVGt8uRRw)
+[Video link](https://youtu.be/IBYpQYWrqyA)
